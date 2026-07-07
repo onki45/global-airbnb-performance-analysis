@@ -1,7 +1,7 @@
-Global Airbnb Performance Analysis
+# Global Airbnb Performance Analysis
 An end-to-end Data Analytics project showcasing ETL data transformation, data modeling, and an interactive Power BI dashboard tracking 279K+ global Airbnb listings
 
-Global Airbnb Performance Analysis
+
 📌 Overview
 This project presents a comprehensive, data-driven analysis of global Airbnb performance tracking market growth, regional market share, dynamic pricing, and host trust metrics. Built entirely from raw data to an interactive Power BI dashboard, the project translates over 279K listings into actionable business insights that track performance trends across the product lifecycle stages (Introduction, Growth, Maturity, Decline, Reinvention, and Covid-19).
 

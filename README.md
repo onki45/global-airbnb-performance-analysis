@@ -6,6 +6,7 @@ An end-to-end Data Analytics project showcasing ETL data transformation, data mo
 This project presents a comprehensive, data-driven analysis of global Airbnb performance tracking market growth, regional market share, dynamic pricing, and host trust metrics. Built entirely from raw data to an interactive Power BI dashboard, the project translates over 279K listings into actionable business insights that track performance trends across the product lifecycle stages (Introduction, Growth, Maturity, Decline, Reinvention, and Covid-19).
 
 📊 Dataset Specifications
+
 Source Format: Microsoft Excel / CSV format.
 
 Volume: 279,712 unique listings across 10 global major cities.
@@ -14,14 +15,18 @@ Ecosystem Scale: Tracks 182,024 hosts, 144 distinct property types, and over 5,3
 
 Timeline Covered: Historical coverage from 2008 to 2021.
 
+
 🛠️ Tools & Technologies Used
+
 Data Cleansing & ETL: Power Query (M Formula Language)
 
 Data Modeling & Core Analytics: Power BI Desktop, DAX
 
 Data Visualization: Power BI Dashboarding (including Pareto charts, Ribbon charts, and matrix heatmaps)
 
+
 📈 Analytical Steps & Workflow
+
 1. Data Processing & ETL (Power Query)
 Imported and merged multi-city raw tables into a single high-performance working schema.
 
@@ -34,10 +39,13 @@ Configured logical relationships to slice analytics by geographic dimensions, ro
 
 Built key DAX measures to calculate cumulative percentages for city-based market share distributions.
 
+
 3. Dashboard UI/UX Design
+
 Designed a clean, consistent multi-page layout focusing on 3 critical core perspectives: New Listings Lifecycle, Market Share & Ratings Analysis, and Review Frequencies & Host Trust Vectors.
 
 🖥️ Dashboard Insights & Visuals
+
 Page 1: Growth & Lifecycle Performance
 Tracks listings across product development stages. Highlights a surge matching the 2015 Peak followed by local regulatory tightening in 2016-2017, leading to a strong recovery until the sudden impact of the 2019 COVID-19 pandemic.
 
@@ -52,6 +60,7 @@ Evaluates host verification metrics by matching verified badges against profile 
 Features a chronological ribbon chart to capture shifts in monthly review volumes across cities.
 
 🏆 Key Results & Data Insights
+
 The Core Market Drivers: A Pareto analysis reveals that Paris, New York City, and Sydney dominate the ecosystem—accounting for almost half of all global listings and 48% of total reviews.
 
 The Paris Pricing Paradox: Paris stands out as the city with the highest total listing and review counts. This is heavily driven by market factors where local Hotel Room rates average $800, making private variants highly competitive alternatives ($673 for entire places, $462 for private rooms).
